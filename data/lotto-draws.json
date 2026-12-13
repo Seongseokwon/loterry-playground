@@ -1,5 +1,21 @@
 [
   {
+    "round": 1254,
+    "date": "2026-12-12",
+    "numbers": [
+      24,
+      33,
+      36,
+      39,
+      41,
+      43
+    ],
+    "bonus": 23,
+    "totalSell": 118150581000,
+    "firstWinAmount": 1465062394,
+    "firstWinners": 20
+  },
+  {
     "round": 1253,
     "date": "2026-12-05",
     "numbers": [
